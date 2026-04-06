@@ -1,0 +1,1 @@
+ELASTICSEARCH_EXPORTER_OPTS="--es.uri=http://localhost:9200"
