@@ -3,7 +3,7 @@
 %global group prometheus
 
 Name: elasticsearch_exporter
-Version: 1.10.0
+Version: 1.11.0
 Release: 1%{?dist}
 Summary: Elasticsearch stats exporter for Prometheus.
 License: ASL 2.0
@@ -54,5 +54,7 @@ exit 0
 %{_unitdir}/%{name}.service
 
 %changelog
+* Thu Aug 06 2026 Ivan Garcia <igarcia@cloudox.org> - 1.11.0
+- Initial packaging for the 1.11.0 branch
 * Tue Mar 31 2026 Ivan Garcia <igarcia@cloudox.org> - 1.10.0
 - Initial packaging for the 1.10.0 branch
