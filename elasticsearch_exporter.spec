@@ -4,8 +4,8 @@
 
 Name: elasticsearch_exporter
 Version: 1.11.0
-Release: 1%{?dist}
-Summary: Elasticsearch stats exporter for Prometheus.
+Release: 2%{?dist}
+Summary: Prometheus exporter for Elasticsearch metrics
 License: ASL 2.0
 URL:     https://github.com/prometheus-community/elasticsearch_exporter
 
@@ -17,7 +17,7 @@ Source2: %{name}.default
 Requires(pre): shadow-utils
 
 %description
-Prometheus exporter for various metrics about ElasticSearch, written in Go.
+Prometheus exporter for various metrics about Elasticsearch, written in Go.
 
 %prep
 %setup -q -n %{name}-%{version}.linux-amd64
@@ -54,7 +54,10 @@ exit 0
 %{_unitdir}/%{name}.service
 
 %changelog
-* Thu Aug 06 2026 Ivan Garcia <igarcia@cloudox.org> - 1.11.0
+* Sat Nov 28 2026 Ivan Garcia <igarcia@cloudox.org> - 1.11.0-2
+- Publish RPMs as GitHub release assets instead of copying them over SSH
+- Fix spec typos and normalize summary/changelog
+* Thu Aug 06 2026 Ivan Garcia <igarcia@cloudox.org> - 1.11.0-1
 - Initial packaging for the 1.11.0 branch
-* Tue Mar 31 2026 Ivan Garcia <igarcia@cloudox.org> - 1.10.0
+* Tue Mar 31 2026 Ivan Garcia <igarcia@cloudox.org> - 1.10.0-1
 - Initial packaging for the 1.10.0 branch
